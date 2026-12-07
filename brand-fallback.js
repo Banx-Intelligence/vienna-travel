@@ -1,1 +1,1 @@
-window.ViennaBrand?.ready(); document.getElementById('vienna-splash')?.classList.add('is-ready');
+if(window.ViennaBrand){window.ViennaBrand.ready()}else{document.getElementById('vienna-splash')?.classList.add('is-ready')}
