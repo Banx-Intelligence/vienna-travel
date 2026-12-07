@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "city": {
+    "id": "vienna",
+    "name": "Wien",
+    "timezone": "Europe/Vienna",
+    "currency": "EUR"
+  },
+  "activities": [
+    {
+      "id": "vie-abflug-koln",
+      "title": "Abflug Köln",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-ankunft-wien",
+      "title": "Ankunft Wien",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-gepack-am-hotel-abgeben",
+      "title": "Gepäck am Hotel abgeben",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-schloss-belvedere",
+      "title": "Schloss Belvedere",
+      "category": "sight",
+      "description": "Barocke Schlossanlage, Garten und Weihnachtsmarkt. Außenbesuch eingeplant; Museum optional.",
+      "durationText": "60–90 Min.",
+      "openingHoursText": "Weihnachtsmarkt am Sonntag 10–21 Uhr.",
+      "tip": "Fototipp: Blick vom Wasserbecken auf die beleuchtete Fassade. Marktbesuch kostenlos.",
+      "photo": {
+        "file": "Schloss Belvedere am Weihnachten.jpg",
+        "author": "Tudoi61",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-hotel-check-in",
+      "title": "Hotel-Check-in",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-stephansdom",
+      "title": "Stephansdom",
+      "category": "sight",
+      "description": "Gotisches Wahrzeichen im Herzen der Altstadt. Turm und Sonderbereiche kosten extra.",
+      "durationText": "30–45 Min.",
+      "openingHoursText": null,
+      "tip": "Auch den Markt direkt am Dom mitnehmen (11–21 Uhr).",
+      "photo": {
+        "file": "Stephansplatz Stephansdom Weihnachtsbeleuchtung.jpg",
+        "author": "Geolina163",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-graben-und-kohlmarkt",
+      "title": "Graben und Kohlmarkt",
+      "category": "market",
+      "description": "Festliche Beleuchtung, Pestsäule und elegante Einkaufsstraßen.",
+      "durationText": "45–60 Min.",
+      "openingHoursText": null,
+      "tip": "Nach Einbruch der Dunkelheit sind die Kronleuchter besonders schön. Zum Abendessen etwa Figlmüller oder günstiger ein Würstelstand.",
+      "photo": {
+        "file": "Graben Weihnachtsbeleuchtung 4.jpg",
+        "author": "Geolina163",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-wiener-abendessen",
+      "title": "Wiener Abendessen",
+      "category": "food",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-fruhstuck",
+      "title": "Frühstück",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-mariahilfer-stra-e",
+      "title": "Mariahilfer Straße",
+      "category": "sight",
+      "description": "Shopping und Bäckereien; Einkäufe außerhalb des Reisebudgets.",
+      "durationText": "90–120 Min.",
+      "openingHoursText": null,
+      "tip": "Mittagspause vor dem Spittelberg einplanen; Shopping separat vom Reisebudget.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-spittelberg",
+      "title": "Spittelberg",
+      "category": "market",
+      "description": "Kleine historische Gassen; Marktöffnungszeiten vorab prüfen.",
+      "durationText": "45–60 Min.",
+      "openingHoursText": "Montag 14–21:30 Uhr.",
+      "tip": "Kleine Seitengassen erkunden, bevor es am Abend voller wird. Montag 14–21:30 Uhr.",
+      "photo": {
+        "file": "Spittelberg Weihnachtsmarkt 2023 01.jpg",
+        "author": "Geolina163",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-schloss-schonbrunn",
+      "title": "Schloss Schönbrunn",
+      "category": "sight",
+      "description": "Schlosspark und Außenansicht. Innenbesichtigung nicht im Budget.",
+      "durationText": "60–90 Min.",
+      "openingHoursText": null,
+      "tip": "Außenbesuch; Schlossmuseum nicht eingeplant. Bei Dunkelheit direkt zum Markt.",
+      "photo": {
+        "file": "Weihnachtsmarkt in Schönbrunn.jpg",
+        "author": "Vsatinet",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-weihnachtsmarkt-schonbrunn",
+      "title": "Weihnachtsmarkt Schönbrunn",
+      "category": "market",
+      "description": "Punsch und Handwerk vor imperialer Kulisse.",
+      "durationText": "45–60 Min.",
+      "openingHoursText": "10–21 Uhr; Eintritt zum Markt frei.",
+      "tip": "Vor dem Lichtergarten etwas essen; Markt kostenlos.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-imperial-lights-schonbrunn",
+      "title": "Imperial Lights Schönbrunn",
+      "category": "sight",
+      "description": "Ab 48 € für zwei; 55 € eingeplant.",
+      "durationText": "60–90 Min.",
+      "openingHoursText": null,
+      "tip": "Ab 24 € pro Person, Zeitfenster erforderlich. 55 € bleiben als Planreserve vorgesehen.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": "https://www.schoenbrunn.at/veranstaltungen/alle-veranstaltungen/event/lichtergarten",
+      "verification": "partially-reviewed"
+    },
+    {
+      "id": "vie-sisi-museum-hofburg",
+      "title": "Sisi-Museum Hofburg",
+      "category": "sight",
+      "description": "54 € für zwei eingeplant. Kaiserappartements und Geschichte Elisabeths.",
+      "durationText": "90–120 Min.",
+      "openingHoursText": null,
+      "tip": "27 € pro Person laut offizieller Preisliste; Zeitfenster 10 Uhr vorab buchen.",
+      "photo": null,
+      "coordinates": null,
+      "price": {
+        "adultEUR": 27,
+        "status": "source-listed",
+        "checkedAt": "2026-12-07"
+      },
+      "source": "https://www.sisimuseum-hofburg.at/unsere-tickets/tickets-preise",
+      "verification": "partially-reviewed"
+    },
+    {
+      "id": "vie-demel",
+      "title": "Demel",
+      "category": "food",
+      "description": "Traditionelle Konditorei; eine Süßspeise teilen.",
+      "durationText": "45–60 Min.",
+      "openingHoursText": null,
+      "tip": "Kaiserschmarrn oder Torte teilen; bei langer Schlange ein anderes Kaffeehaus wählen.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-freyung-und-am-hof",
+      "title": "Freyung und Am Hof",
+      "category": "market",
+      "description": "Zwei stimmungsvolle Adventmärkte in kurzer Gehentfernung.",
+      "durationText": "60 Min.",
+      "openingHoursText": "Freyung 10–21 Uhr, Am Hof 11–21 Uhr.",
+      "tip": "Handwerk und kleine Geschenke; beide Märkte liegen nah beieinander.",
+      "photo": {
+        "file": "Wien, Am Hof, Weihnachtsmarkt.jpg",
+        "author": "Palickap",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-christkindlmarkt-rathausplatz",
+      "title": "Christkindlmarkt Rathausplatz",
+      "category": "market",
+      "description": "Herzerlbaum, Lichter und Marktstände.",
+      "durationText": "45–60 Min.",
+      "openingHoursText": "10–22 Uhr.",
+      "tip": "Herzerlbaum und beleuchtetes Rathaus als gemeinsames Fotomotiv.",
+      "photo": {
+        "file": "Wien - Christkindlmarkt, Rathausplatz.JPG",
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 4.0",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-eislaufen-rathausplatz",
+      "title": "Eislaufen Rathausplatz",
+      "category": "sight",
+      "description": "Online 37,80 € für zwei inklusive Leihschuhen; vor Ort 42 €.",
+      "durationText": "60–90 Min.",
+      "openingHoursText": "10–22 Uhr.",
+      "tip": "Online 9,90 € Eintritt + 9 € Leihschuhe pro Person; zusammen 37,80 €. Vor Ort zusammen 42 €.",
+      "photo": null,
+      "coordinates": null,
+      "price": {
+        "adultEUR": 9.9,
+        "scope": "online admission only",
+        "status": "source-listed",
+        "checkedAt": "2026-12-07"
+      },
+      "source": "https://www.christkindlmarkt.at/eislaufen-preise/",
+      "verification": "partially-reviewed"
+    },
+    {
+      "id": "vie-romantisches-dinner",
+      "title": "Romantisches Dinner",
+      "category": "food",
+      "description": "70 € für zwei. Menüpreise vor Reservierung prüfen.",
+      "durationText": "90 Min.",
+      "openingHoursText": null,
+      "tip": "70 € für zwei als Obergrenze; Menü vor Reservierung prüfen. Innenstadt oder Nähe Hotel.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-check-out-und-gepack-abgeben",
+      "title": "Check-out und Gepäck abgeben",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-naschmarkt",
+      "title": "Naschmarkt",
+      "category": "market",
+      "description": "Marktbummel und Mittagssnack.",
+      "durationText": "45–60 Min.",
+      "openingHoursText": null,
+      "tip": "Mittagssnack und kulinarische Mitbringsel; Shopping separat.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-karlskirche",
+      "title": "Karlskirche",
+      "category": "sight",
+      "description": "Barockkirche und Fotospot am Karlsplatz.",
+      "durationText": "30–45 Min.",
+      "openingHoursText": "Art Advent 12–20 Uhr.",
+      "tip": "Spiegelung im Wasserbecken, falls Wasser vorhanden. Art Advent 12–20 Uhr: Besuch auf 12 Uhr gelegt.",
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-prater-wintermarkt",
+      "title": "Prater Wintermarkt",
+      "category": "market",
+      "description": "Wintermarkt am Riesenradplatz; Riesenrad nur optional.",
+      "durationText": "60–90 Min.",
+      "openingHoursText": "Mittwoch 12–22 Uhr.",
+      "tip": "Riesenradplatz kostenlos; Fahrt optional, nicht im Budget. Foto zeigt das Riesenrad, nicht den Wintermarkt.",
+      "photo": {
+        "file": "Wien - Prater - Riesenrad.jpg",
+        "author": "Haeferl",
+        "license": "CC BY-SA 3.0/at",
+        "status": "inherited-unverified"
+      },
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-gepack-abholen",
+      "title": "Gepäck abholen",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-zug-zum-flughafen-wien",
+      "title": "Zug zum Flughafen Wien",
+      "category": "logistics",
+      "description": "Abfahrt gegen 17 Uhr; Ziel Terminal spätestens 17:45 Uhr.",
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    },
+    {
+      "id": "vie-ruckflug-nach-koln",
+      "title": "Rückflug nach Köln",
+      "category": "logistics",
+      "description": null,
+      "durationText": null,
+      "openingHoursText": null,
+      "tip": null,
+      "photo": null,
+      "coordinates": null,
+      "price": null,
+      "source": null,
+      "verification": "inherited-plan-data"
+    }
+  ],
+  "defaultItinerary": [
+    {
+      "date": "2026-12-20",
+      "title": "Ankommen",
+      "stops": [
+        {
+          "id": "trip-202612-20-0",
+          "activityId": "vie-abflug-koln",
+          "time": "07:25",
+          "legacyVisitKey": "0-0"
+        },
+        {
+          "id": "trip-202612-20-1",
+          "activityId": "vie-ankunft-wien",
+          "time": "ca. 09:00",
+          "legacyVisitKey": "0-1"
+        },
+        {
+          "id": "trip-202612-20-2",
+          "activityId": "vie-gepack-am-hotel-abgeben",
+          "time": "10:30",
+          "legacyVisitKey": "0-2"
+        },
+        {
+          "id": "trip-202612-20-3",
+          "activityId": "vie-schloss-belvedere",
+          "time": "11:00",
+          "legacyVisitKey": "0-3"
+        },
+        {
+          "id": "trip-202612-20-4",
+          "activityId": "vie-hotel-check-in",
+          "time": "14:00",
+          "legacyVisitKey": "0-4"
+        },
+        {
+          "id": "trip-202612-20-5",
+          "activityId": "vie-stephansdom",
+          "time": "16:00",
+          "legacyVisitKey": "0-5"
+        },
+        {
+          "id": "trip-202612-20-6",
+          "activityId": "vie-graben-und-kohlmarkt",
+          "time": "17:00",
+          "legacyVisitKey": "0-6"
+        },
+        {
+          "id": "trip-202612-20-7",
+          "activityId": "vie-wiener-abendessen",
+          "time": "18:30",
+          "legacyVisitKey": "0-7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Kaiserliches Wien",
+      "stops": [
+        {
+          "id": "trip-202612-21-0",
+          "activityId": "vie-fruhstuck",
+          "time": "08:30",
+          "legacyVisitKey": "1-0"
+        },
+        {
+          "id": "trip-202612-21-1",
+          "activityId": "vie-mariahilfer-stra-e",
+          "time": "10:00",
+          "legacyVisitKey": "1-1"
+        },
+        {
+          "id": "trip-202612-21-2",
+          "activityId": "vie-spittelberg",
+          "time": "14:00",
+          "legacyVisitKey": "1-2"
+        },
+        {
+          "id": "trip-202612-21-3",
+          "activityId": "vie-schloss-schonbrunn",
+          "time": "15:30",
+          "legacyVisitKey": "1-3"
+        },
+        {
+          "id": "trip-202612-21-4",
+          "activityId": "vie-weihnachtsmarkt-schonbrunn",
+          "time": "16:45",
+          "legacyVisitKey": "1-4"
+        },
+        {
+          "id": "trip-202612-21-5",
+          "activityId": "vie-imperial-lights-schonbrunn",
+          "time": "18:00",
+          "legacyVisitKey": "1-5"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Weihnachten zu zweit",
+      "stops": [
+        {
+          "id": "trip-202612-22-0",
+          "activityId": "vie-fruhstuck",
+          "time": "08:30",
+          "legacyVisitKey": "2-0"
+        },
+        {
+          "id": "trip-202612-22-1",
+          "activityId": "vie-sisi-museum-hofburg",
+          "time": "10:00",
+          "legacyVisitKey": "2-1"
+        },
+        {
+          "id": "trip-202612-22-2",
+          "activityId": "vie-demel",
+          "time": "13:00",
+          "legacyVisitKey": "2-2"
+        },
+        {
+          "id": "trip-202612-22-3",
+          "activityId": "vie-freyung-und-am-hof",
+          "time": "14:30",
+          "legacyVisitKey": "2-3"
+        },
+        {
+          "id": "trip-202612-22-4",
+          "activityId": "vie-christkindlmarkt-rathausplatz",
+          "time": "16:00",
+          "legacyVisitKey": "2-4"
+        },
+        {
+          "id": "trip-202612-22-5",
+          "activityId": "vie-eislaufen-rathausplatz",
+          "time": "17:00",
+          "legacyVisitKey": "2-5"
+        },
+        {
+          "id": "trip-202612-22-6",
+          "activityId": "vie-romantisches-dinner",
+          "time": "19:30",
+          "legacyVisitKey": "2-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Abschied",
+      "stops": [
+        {
+          "id": "trip-202612-23-0",
+          "activityId": "vie-fruhstuck",
+          "time": "08:30",
+          "legacyVisitKey": "3-0"
+        },
+        {
+          "id": "trip-202612-23-1",
+          "activityId": "vie-check-out-und-gepack-abgeben",
+          "time": "09:30",
+          "legacyVisitKey": "3-1"
+        },
+        {
+          "id": "trip-202612-23-2",
+          "activityId": "vie-naschmarkt",
+          "time": "10:00",
+          "legacyVisitKey": "3-2"
+        },
+        {
+          "id": "trip-202612-23-3",
+          "activityId": "vie-karlskirche",
+          "time": "12:00",
+          "legacyVisitKey": "3-3"
+        },
+        {
+          "id": "trip-202612-23-4",
+          "activityId": "vie-prater-wintermarkt",
+          "time": "14:00",
+          "legacyVisitKey": "3-4"
+        },
+        {
+          "id": "trip-202612-23-5",
+          "activityId": "vie-gepack-abholen",
+          "time": "16:00",
+          "legacyVisitKey": "3-5"
+        },
+        {
+          "id": "trip-202612-23-6",
+          "activityId": "vie-zug-zum-flughafen-wien",
+          "time": "17:00",
+          "legacyVisitKey": "3-6"
+        },
+        {
+          "id": "trip-202612-23-7",
+          "activityId": "vie-ruckflug-nach-koln",
+          "time": "20:15",
+          "legacyVisitKey": "3-7"
+        }
+      ]
+    }
+  ]
+}
