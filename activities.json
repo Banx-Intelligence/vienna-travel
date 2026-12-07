@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "city": {
     "id": "vienna",
     "name": "Wien",
@@ -63,10 +63,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.1915,
+        16.3809
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 60,
+        "max": 90,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-hotel-check-in",
@@ -96,10 +105,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.2085,
+        16.3731
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 30,
+        "max": 45,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-graben-und-kohlmarkt",
@@ -115,10 +133,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.2089,
+        16.3672
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 45,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-wiener-abendessen",
@@ -157,10 +184,19 @@
       "openingHoursText": null,
       "tip": "Mittagspause vor dem Spittelberg einplanen; Shopping separat vom Reisebudget.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.199,
+        16.346
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 90,
+        "max": 120,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-spittelberg",
@@ -176,10 +212,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.2033,
+        16.3537
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 45,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-schloss-schonbrunn",
@@ -195,10 +240,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.1845,
+        16.3122
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 60,
+        "max": 90,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-weihnachtsmarkt-schonbrunn",
@@ -209,10 +263,19 @@
       "openingHoursText": "10–21 Uhr; Eintritt zum Markt frei.",
       "tip": "Vor dem Lichtergarten etwas essen; Markt kostenlos.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.1845,
+        16.3122
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 45,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-imperial-lights-schonbrunn",
@@ -223,10 +286,19 @@
       "openingHoursText": null,
       "tip": "Ab 24 € pro Person, Zeitfenster erforderlich. 55 € bleiben als Planreserve vorgesehen.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.184,
+        16.3137
+      ],
       "price": null,
       "source": "https://www.schoenbrunn.at/veranstaltungen/alle-veranstaltungen/event/lichtergarten",
-      "verification": "partially-reviewed"
+      "verification": "partially-reviewed",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 60,
+        "max": 90,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-sisi-museum-hofburg",
@@ -237,14 +309,23 @@
       "openingHoursText": null,
       "tip": "27 € pro Person laut offizieller Preisliste; Zeitfenster 10 Uhr vorab buchen.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2065,
+        16.3654
+      ],
       "price": {
         "adultEUR": 27,
         "status": "source-listed",
         "checkedAt": "2026-12-07"
       },
       "source": "https://www.sisimuseum-hofburg.at/unsere-tickets/tickets-preise",
-      "verification": "partially-reviewed"
+      "verification": "partially-reviewed",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 90,
+        "max": 120,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-demel",
@@ -255,10 +336,19 @@
       "openingHoursText": null,
       "tip": "Kaiserschmarrn oder Torte teilen; bei langer Schlange ein anderes Kaffeehaus wählen.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2083,
+        16.3668
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 45,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-freyung-und-am-hof",
@@ -274,10 +364,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.211,
+        16.365
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 60,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-christkindlmarkt-rathausplatz",
@@ -293,10 +392,19 @@
         "license": "CC BY-SA 4.0",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.2109,
+        16.3572
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 45,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-eislaufen-rathausplatz",
@@ -307,7 +415,10 @@
       "openingHoursText": "10–22 Uhr.",
       "tip": "Online 9,90 € Eintritt + 9 € Leihschuhe pro Person; zusammen 37,80 €. Vor Ort zusammen 42 €.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2109,
+        16.3572
+      ],
       "price": {
         "adultEUR": 9.9,
         "scope": "online admission only",
@@ -315,7 +426,13 @@
         "checkedAt": "2026-12-07"
       },
       "source": "https://www.christkindlmarkt.at/eislaufen-preise/",
-      "verification": "partially-reviewed"
+      "verification": "partially-reviewed",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 60,
+        "max": 90,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-romantisches-dinner",
@@ -329,7 +446,12 @@
       "coordinates": null,
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "durationMinutes": {
+        "min": 90,
+        "max": 90,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-check-out-und-gepack-abgeben",
@@ -354,10 +476,19 @@
       "openingHoursText": null,
       "tip": "Mittagssnack und kulinarische Mitbringsel; Shopping separat.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.1994,
+        16.3617
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 45,
+        "max": 60,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-karlskirche",
@@ -368,10 +499,19 @@
       "openingHoursText": "Art Advent 12–20 Uhr.",
       "tip": "Spiegelung im Wasserbecken, falls Wasser vorhanden. Art Advent 12–20 Uhr: Besuch auf 12 Uhr gelegt.",
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.1983,
+        16.3713
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 30,
+        "max": 45,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-prater-wintermarkt",
@@ -387,10 +527,19 @@
         "license": "CC BY-SA 3.0/at",
         "status": "inherited-unverified"
       },
-      "coordinates": null,
+      "coordinates": [
+        48.2166,
+        16.3958
+      ],
       "price": null,
       "source": null,
-      "verification": "inherited-plan-data"
+      "verification": "inherited-plan-data",
+      "coordinateQuality": "approximate-inherited-map",
+      "durationMinutes": {
+        "min": 60,
+        "max": 90,
+        "quality": "planning-estimate"
+      }
     },
     {
       "id": "vie-gepack-abholen",
@@ -751,10 +900,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2109,
+        16.3572
+      ],
       "price": null,
       "source": "https://www.wien.gv.at/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-hofburg",
@@ -765,10 +918,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2065,
+        16.3654
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-heldenplatz",
@@ -1143,10 +1300,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.1915,
+        16.3809
+      ],
       "price": null,
       "source": "https://www.belvedere.at/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-unteres-belvedere",
@@ -1395,10 +1556,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2089,
+        16.3672
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-graben",
@@ -1759,10 +1924,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2105,
+        16.3687
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-freyung",
@@ -1773,10 +1942,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.211,
+        16.365
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-karlsplatz-advent",
@@ -1787,10 +1960,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.1983,
+        16.3713
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-stephansplatz-advent",
@@ -1801,10 +1978,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2085,
+        16.3731
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-belvedere-advent",
@@ -1815,10 +1996,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.1915,
+        16.3809
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-prater-advent",
@@ -1829,10 +2014,14 @@
       "openingHoursText": null,
       "tip": null,
       "photo": null,
-      "coordinates": null,
+      "coordinates": [
+        48.2166,
+        16.3958
+      ],
       "price": null,
       "source": "https://www.wien.info/",
-      "verification": "editorial-draft-not-verified"
+      "verification": "editorial-draft-not-verified",
+      "coordinateQuality": "approximate-inherited-map"
     },
     {
       "id": "vie-pool-campus",
