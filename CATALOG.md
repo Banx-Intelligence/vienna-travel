@@ -12,3 +12,5 @@ V5.2: separate schedule module; approximate inherited coordinates and structured
 V5.3: smart explorer and immediate swaps. Suggested gaps are heuristic, use 60-minute defaults and 20-minute buffers, not verified routes or opening hours.
 
 V5.4: independent must-see IDs, protected replacement and deletion, explicit move/swap proposals. Timing uses estimated durations and buffers; no verified opening hours or booking constraints.
+
+V5.5: local heuristic trip engine, explicit fixed stop IDs, protected past/visited/logistics, must-see priority, geographical scoring and a persistent backlog. Estimates are not opening-hours, booking, budget or route validation. Preview before apply; old backups migrate.

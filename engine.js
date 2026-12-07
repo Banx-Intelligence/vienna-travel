@@ -1,0 +1,20 @@
+(function(root){
+const min=t=>{let p=t.replace(/^ca\. /,'').split(':').map(Number);return +p[0]*60+ +p[1]},clock=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+const clone=p=>p.map(row=>row.map(x=>({...x})));
+function km(a,b){if(!a?.coordinates||!b?.coordinates)return null;let [x,y]=a.coordinates,[u,v]=b.coordinates,r=Math.PI/180,z=Math.sin((u-x)*r/2)**2+Math.cos(x*r)*Math.cos(u*r)*Math.sin((v-y)*r/2)**2;return 6371*2*Math.asin(Math.sqrt(Math.min(1,z)))}
+function travel(a,b){let d=km(a,b);return d===null?20:Math.max(10,Math.ceil(d*1.25/4*60/5)*5)}
+function duration(a){return a.durationMinutes?.min|| (a.category==='logistics'?30:60)}
+function sorted(row){return row.sort((a,b)=>min(a.time)-min(b.time))}
+function generate({plan,lookup,must=[],locks=[],visited={},backlog=[],nowDay=0,nowMinute=0,delay=0,avoid=[]}){
+ let fixed=new Set(locks),priority=new Set(must),past=(d,x)=>d<nowDay||(d===nowDay&&min(x.time)<=nowMinute),base=plan.map(()=>[]),queue=[],ids=new Set(),locked=[],changes=[],deferred=[];
+ for(let d=0;d<plan.length;d++)for(let st of plan[d]){let x={...st},a=lookup[x.activityId];if(!a||ids.has(x.id))continue;ids.add(x.id);let protectedStop=visited[x.id]||fixed.has(x.id)||a.category==='logistics'||(past(d,x)&&!priority.has(x.activityId));if(protectedStop){base[d].push(x);locked.push(x.id)}else queue.push({...x,originalDay:d,originalTime:x.time})}
+ for(let x of backlog){if(!lookup[x.activityId]||ids.has(x.id))continue;ids.add(x.id);queue.push({...x,originalDay:x.originalDay??nowDay,originalTime:x.originalTime||'12:00'})}
+ for(let id of priority){if(!lookup[id]||lookup[id].category==='logistics'||base.flat().some(x=>x.activityId===id)||queue.some(x=>x.activityId===id))continue;let key='custom-engine-'+id,n=1;while(ids.has(key))key='custom-engine-'+id+'-'+n++;ids.add(key);queue.push({id:key,activityId:id,time:'12:00',originalDay:nowDay,originalTime:'12:00'})}
+ queue.sort((a,b)=>Number(priority.has(b.activityId))-Number(priority.has(a.activityId))||a.originalDay-b.originalDay||min(a.originalTime)-min(b.originalTime)||a.id.localeCompare(b.id));
+ for(let row of base)sorted(row);
+ for(let x of queue){let a=lookup[x.activityId],best=null,dur=duration(a);if(avoid.includes(x.activityId)){deferred.push(x);continue}for(let d=Math.max(0,nowDay);d<4;d++){let row=base[d],start=Math.max(d===0?660:540,d===nowDay?nowMinute+delay+15:0),end=d===3?960:1260;for(let t=Math.ceil(start/15)*15;t+dur<=end;t+=15){let prev=null,next=null;for(let y of row){if(min(y.time)<=t)prev=y;else{next=y;break}}if(prev&&t<min(prev.time)+duration(lookup[prev.activityId])+travel(lookup[prev.activityId],a))continue;if(next&&t+dur+travel(a,lookup[next.activityId])>min(next.time))continue;let near=0,known=0;for(let y of [prev,next]){let dist=y&&km(a,lookup[y.activityId]);if(dist!==null&&dist!==false&&typeof dist==='number'){near+=dist;known++}}let score=(known?near/known*18:16)+Math.abs(d-x.originalDay)*14+Math.abs(t-min(x.originalTime))/45+(known?0:8);if(/markt|lights/i.test(a.title)&&t<15*60)score+=25;if(!best||score<best.score)best={d,t,score}}}if(!best){deferred.push(x);continue}let st={id:x.id,activityId:x.activityId,time:clock(best.t)};base[best.d].push(st);sorted(base[best.d]);if(best.d!==x.originalDay||st.time!==x.originalTime||!plan.flat().some(y=>y.id===x.id))changes.push({id:x.id,activityId:x.activityId,fromDay:x.originalDay,fromTime:x.originalTime,day:best.d,time:st.time})}
+ let unresolved=must.filter(id=>!base.flat().some(x=>x.activityId===id));
+ return {plan:base,backlog:deferred,changes,unresolved,locked,unknown:base.flat().filter(x=>lookup[x.activityId].category!=='logistics'&&(!lookup[x.activityId].coordinates||!lookup[x.activityId].durationMinutes||!lookup[x.activityId].openingHoursText)).length};
+}
+root.ViennaEngine={generate,travel,duration};
+})(window);
