@@ -8,3 +8,5 @@ V5: editorial starter pool; unverified entries intentionally omit price, hours, 
 V5.1: local recommendation ranking uses category affinity, planned activity exclusion and explicit filters. Budget and distance filters require actual structured values; unknowns never qualify. Indoor category is a heuristic, not live weather or opening-hours validation.
 
 V5.2: separate schedule module; approximate inherited coordinates and structured duration estimates. Day map reflects itinerary; unknown coordinates remain null. Walk estimate is a heuristic, not routing. No automatic reordering.
+
+V5.3: smart explorer and immediate swaps. Suggested gaps are heuristic, use 60-minute defaults and 20-minute buffers, not verified routes or opening hours.

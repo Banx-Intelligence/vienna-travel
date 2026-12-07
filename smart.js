@@ -1,0 +1,7 @@
+(function(root){
+function min(t){let p=t.replace(/^ca\. /,'').split(':').map(Number);return p[0]*60+p[1]}
+function clock(n){return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function slots(plan,lookup,a){let result=[];for(let d=0;d<plan.length;d++){let row=plan[d],duration=a.durationMinutes?.max||60;for(let i=0;i<row.length-1;i++){let x=row[i],y=row[i+1],previous=lookup[x.activityId],end=min(y.time)-20,start=Math.max(9*60,min(x.time)+(previous.durationMinutes?.max||60)+20);start=Math.ceil(start/15)*15;if(start+duration<=end&&start+duration<=21*60)result.push({day:d,time:clock(start),space:end-start})}}return result}
+function rank(items,plan,lookup,day,category,query){let planned=new Set(plan.flat().map(x=>x.activityId)),q=query.trim().toLocaleLowerCase('de');return items.filter(a=>a.category!=='logistics'&&(!category||a.category===category)&&(!q||(a.title+' '+(a.description||'')).toLocaleLowerCase('de').includes(q))).map(a=>{let gaps=slots(plan,lookup,a),score=(planned.has(a.id)?-100:0)+(gaps.some(x=>x.day===day)?20:0)+(a.coordinates?8:0)+(a.durationMinutes?5:0)+(['market','coffee','sight','museum'].includes(a.category)?5:0);return {a,score,gaps,planned:planned.has(a.id)}}).sort((a,b)=>b.score-a.score||a.a.title.localeCompare(b.a.title,'de'))}
+root.ViennaSmart={slots,rank};
+})(window);
