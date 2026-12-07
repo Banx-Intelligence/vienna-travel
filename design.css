@@ -22,3 +22,5 @@ nav{background:var(--white);border-top:1px solid var(--line);box-shadow:none;gap
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* Keep the compact viewport behavior and accessible focus; no double-tap zoom. */
 html,body,button,a,input,select,label,main{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+
+.premiumfacts{display:grid;gap:3px;margin:6px 0}.premiumfacts small{font-size:11px;line-height:1.45;color:var(--muted)}.premiumfacts a{color:var(--wine)}

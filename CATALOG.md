@@ -18,3 +18,5 @@ V5.5: local heuristic trip engine, explicit fixed stop IDs, protected past/visit
 V5.6: visual-only redesign, separated legacy base.css and token-based design.css. Uses existing attributed Wikimedia images and system fonts; no new paid service. Existing itinerary and engine modules unchanged.
 
 V5.7: Vienna Signature — SVG monogram and winter ornament, immediate readiness-driven splash, local brand stylesheet and safe action feedback. Existing scheduling modules unchanged.
+
+V5.8: dated opening windows for Dec 20–23 2026, official source URLs, selected price fields, approximate coordinate quality, curated tags and attributed Wikimedia photos. Unknown hours remain unknown. No live ticket or route verification. Fixed stops remain unchanged.

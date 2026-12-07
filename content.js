@@ -1,0 +1,1 @@
+(function(root){function fits(a,d,t,len){let w=a?.tripHours?.windows;if(!w||d<0||d>3)return true;let h=w[d];return !!h&&t>=h[0]&&t+len<=h[1]}function known(a){return !!a?.tripHours?.windows}function cost(a){return typeof a?.price?.adultEUR==='number'&&Number.isFinite(a.price.adultEUR)?a.price.adultEUR:null}root.ViennaContent={fits,known,cost}})(window);
