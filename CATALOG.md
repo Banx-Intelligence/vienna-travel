@@ -10,3 +10,5 @@ V5.1: local recommendation ranking uses category affinity, planned activity excl
 V5.2: separate schedule module; approximate inherited coordinates and structured duration estimates. Day map reflects itinerary; unknown coordinates remain null. Walk estimate is a heuristic, not routing. No automatic reordering.
 
 V5.3: smart explorer and immediate swaps. Suggested gaps are heuristic, use 60-minute defaults and 20-minute buffers, not verified routes or opening hours.
+
+V5.4: independent must-see IDs, protected replacement and deletion, explicit move/swap proposals. Timing uses estimated durations and buffers; no verified opening hours or booking constraints.
