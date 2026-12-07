@@ -4,3 +4,5 @@ Seed dataset derived from the existing Vienna itinerary. Stable activity IDs dif
 
 
 V5: editorial starter pool; unverified entries intentionally omit price, hours, coordinates and photos. The catalog is embedded in the offline HTML build; keep it synchronized with activities.json. Custom plan stored under vie5-plan; stable stop IDs preserve completed state when retimed.
+
+V5.1: local recommendation ranking uses category affinity, planned activity exclusion and explicit filters. Budget and distance filters require actual structured values; unknowns never qualify. Indoor category is a heuristic, not live weather or opening-hours validation.
