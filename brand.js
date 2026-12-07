@@ -1,0 +1,6 @@
+(function(root,doc){
+const messages={must:'Ein besonderes Erlebnis vorgemerkt.',unmust:'Must-see entfernt.',add:'Ein neuer Moment für eure Reise.',swap:'Euer Tag wurde angepasst.',time:'Neue Uhrzeit gespeichert.',move:'Euer Erlebnis bleibt im Plan.',plan:'Euer Wien-Plan ist bereit.',delete:'Aktivität aus dem Plan entfernt.'};let timer;
+function ready(){try{let el=doc.getElementById('vienna-splash');if(!el)return;el.classList.add('is-ready');el.setAttribute('aria-hidden','true');el.removeAttribute('role');el.removeAttribute('aria-label');el.addEventListener('transitionend',()=>el.remove(),{once:true});root.setTimeout(()=>el.remove(),350)}catch{}}
+function moment(key){try{let el=doc.getElementById('vienna-moment');if(!el||!messages[key])return false;let msg=el.querySelector('.moment-message');if(!msg)return false;root.clearTimeout(timer);msg.textContent=messages[key];el.classList.add('is-visible');timer=root.setTimeout(()=>{el.classList.remove('is-visible');msg.textContent=''},2600);return true}catch{return false}}
+root.ViennaBrand={ready,moment};
+})(window,document);

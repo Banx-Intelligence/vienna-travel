@@ -1,0 +1,1 @@
+window.ViennaBrand?.ready(); document.getElementById('vienna-splash')?.classList.add('is-ready');

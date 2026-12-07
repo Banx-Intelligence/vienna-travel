@@ -16,3 +16,5 @@ V5.4: independent must-see IDs, protected replacement and deletion, explicit mov
 V5.5: local heuristic trip engine, explicit fixed stop IDs, protected past/visited/logistics, must-see priority, geographical scoring and a persistent backlog. Estimates are not opening-hours, booking, budget or route validation. Preview before apply; old backups migrate.
 
 V5.6: visual-only redesign, separated legacy base.css and token-based design.css. Uses existing attributed Wikimedia images and system fonts; no new paid service. Existing itinerary and engine modules unchanged.
+
+V5.7: Vienna Signature — SVG monogram and winter ornament, immediate readiness-driven splash, local brand stylesheet and safe action feedback. Existing scheduling modules unchanged.
